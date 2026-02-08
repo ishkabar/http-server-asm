@@ -1,7 +1,5 @@
 # HTTP Server in x86-64 Assembly
 
-# HTTP Server in x86-64 Assembly
-
 ![Assembly](https://img.shields.io/badge/Assembly-x86--64-red?style=flat-square&logo=assemblyscript) 
 ![NASM](https://img.shields.io/badge/NASM-2.16+-blue?style=flat-square) 
 ![Linux](https://img.shields.io/badge/Linux-Only-FCC624?style=flat-square&logo=linux&logoColor=black) 
@@ -257,4 +255,5 @@ If you want to learn low-level systems programming and understand how HTTP serve
 
 **Author**: Learning x86-64 assembly the hard way  
 **Status**: Work in progress  
+
 **Target**: Full HTTP/1.1 server with modern features
